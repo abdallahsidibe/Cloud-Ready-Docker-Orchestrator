@@ -1,7 +1,3 @@
-# ----------------------------
-# Variables for Docker-based stack
-# ----------------------------
-
 # Images
 variable "backend_image" {
   description = "Docker image for the backend (Node.js)"
